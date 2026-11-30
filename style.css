@@ -218,6 +218,7 @@ h2 {
   height: 100%;
   object-fit: cover;
   display: block;
+  transform: scale(1.65) translateY(-3.2%);
 }
 
 .quick-info {
